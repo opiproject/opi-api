@@ -46,6 +46,13 @@
     },
     {
       "fileMatch": ["(^|\\/)buf.gen.yaml"],
+      "matchStrings": ["grpc/go:(?<currentValue>.*?)\\s"],
+      "datasourceTemplate": "github-tags",
+      "depNameTemplate": "grpc/grpc-go",
+      "extractVersionTemplate": "^cmd/protoc-gen-go-grpc/v(?<version>.*)$"
+    },
+    {
+      "fileMatch": ["(^|\\/)buf.gen.yaml"],
       "matchStrings": ["grpc-ecosystem/gateway:(?<currentValue>.*?)\\s"],
       "datasourceTemplate": "github-tags",
       "depNameTemplate": "grpc-ecosystem/grpc-gateway"
